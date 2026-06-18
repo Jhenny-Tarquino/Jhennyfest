@@ -1,0 +1,78 @@
+<!doctype html>
+<html lang="es">
+  <head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>Afters | JeniFest</title>
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet">
+    <link rel="stylesheet" href="css/styles.css">
+  </head>
+  <body>
+    <header class="site-header">
+      <nav class="navbar navbar-expand-lg glass-nav">
+        <div class="container">
+          <a class="navbar-brand brand-mark" href="index.html"><span class="brand-orbit"><span class="logo-sun"></span><span class="logo-note">J</span></span><span>JeniFest</span></a>
+          <button class="navbar-toggler menu-button" type="button" data-bs-toggle="collapse" data-bs-target="#mainNav" aria-label="Abrir menu"><span></span><span></span><span></span></button>
+          <div class="collapse navbar-collapse" id="mainNav">
+            <ul class="navbar-nav ms-auto align-items-lg-center gap-lg-3">
+              <li class="nav-item"><a class="nav-link" href="index.html">Inicio</a></li>
+              <li class="nav-item"><a class="nav-link" href="artistas.html">Artistas</a></li>
+              <li class="nav-item"><a class="nav-link" href="experiencias.html">Experiencias</a></li>
+              <li class="nav-item"><a class="nav-link active" href="afters.html">Afters</a></li>
+              <li class="nav-item"><a class="nav-link nav-pill" href="entradas.html">Entradas</a></li>
+            </ul>
+          </div>
+        </div>
+      </nav>
+    </header>
+
+    <main class="page-shell">
+      <section class="container">
+        <div class="section-title">
+          <p class="eyebrow">After oficial en Cochabamba</p>
+          <h1>Escoge donde sigue la noche</h1>
+        </div>
+        <div class="after-layout">
+          <div class="after-list" id="afterList">
+            <button class="after-option active" data-after="0" type="button">
+              <span>Zona Norte</span>
+              <strong>Euphoria</strong>
+            </button>
+            <button class="after-option" data-after="1" type="button">
+              <span>Cala Cala</span>
+              <strong>Alice Ark</strong>
+            </button>
+            <button class="after-option" data-after="2" type="button">
+              <span>Recoleta</span>
+              <strong>Noma</strong>
+            </button>
+            <button class="after-option" data-after="3" type="button">
+              <span>Queru Queru</span>
+              <strong>Mamba</strong>
+            </button>
+          </div>
+
+          <article class="after-detail">
+            <img id="afterImage" src="https://images.unsplash.com/photo-1571266028243-d220c9c3b7d6?auto=format&fit=crop&w=1000&q=80" alt="Luces de after party">
+            <div>
+              <p class="eyebrow" id="afterZone">Zona Norte</p>
+              <h2 id="afterName">Euphoria</h2>
+              <p id="afterDescription">After con luces intensas, DJs de reggaeton, cumbia remix y hits pop. Ideal para grupos grandes que quieren seguir bailando.</p>
+              <div class="after-tags" id="afterTags">
+                <span>Cumbia remix</span>
+                <span>Reggaeton</span>
+                <span>02:00 - 05:00</span>
+              </div>
+              <button class="btn btn-glow mt-4" id="afterReserve" type="button">Elegir after</button>
+              <p class="confirmation" id="afterConfirmation" aria-live="polite"></p>
+            </div>
+          </article>
+        </div>
+      </section>
+    </main>
+
+    <footer class="site-footer"><div class="container"><span>JeniFest 2026</span><span>Cochabamba, Bolivia</span></div></footer>
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
+    <script src="js/main.js"></script>
+  </body>
+</html>

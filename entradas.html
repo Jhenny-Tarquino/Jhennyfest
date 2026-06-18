@@ -1,0 +1,177 @@
+<!doctype html>
+<html lang="es">
+  <head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>Entradas | JeniFest</title>
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet">
+    <link rel="stylesheet" href="css/styles.css">
+  </head>
+  <body>
+    <header class="site-header">
+      <nav class="navbar navbar-expand-lg glass-nav">
+        <div class="container">
+          <a class="navbar-brand brand-mark" href="index.html"><span class="brand-orbit"><span class="logo-sun"></span><span class="logo-note">J</span></span><span>JeniFest</span></a>
+          <button class="navbar-toggler menu-button" type="button" data-bs-toggle="collapse" data-bs-target="#mainNav" aria-label="Abrir menu"><span></span><span></span><span></span></button>
+          <div class="collapse navbar-collapse" id="mainNav">
+            <ul class="navbar-nav ms-auto align-items-lg-center gap-lg-3">
+              <li class="nav-item"><a class="nav-link" href="index.html">Inicio</a></li>
+              <li class="nav-item"><a class="nav-link" href="artistas.html">Artistas</a></li>
+              <li class="nav-item"><a class="nav-link" href="experiencias.html">Experiencias</a></li>
+              <li class="nav-item"><a class="nav-link" href="afters.html">Afters</a></li>
+              <li class="nav-item"><a class="nav-link active nav-pill" href="entradas.html">Entradas</a></li>
+            </ul>
+          </div>
+        </div>
+      </nav>
+    </header>
+
+    <main class="page-shell">
+      <section class="container">
+        <div class="section-title">
+          <p class="eyebrow">Tickets</p>
+          <h1>Elige tu entrada</h1>
+        </div>
+        <div class="section-title ticket-subtitle">
+          <p class="eyebrow">Pases completos</p>
+          <h2>Acceso para los 5 dias</h2>
+        </div>
+        <div class="ticket-grid">
+          <article class="ticket-card" data-price="350" data-ticket="General 5 dias">
+            <span>General</span>
+            <h2>Bs 350</h2>
+            <p>Acceso a los cinco dias, escenarios principales y zonas de comida.</p>
+            <button class="btn btn-glow select-ticket" type="button">Seleccionar</button>
+          </article>
+          <article class="ticket-card featured" data-price="680" data-ticket="Fan Pass 5 dias">
+            <span>Fan Pass</span>
+            <h2>Bs 680</h2>
+            <p>Ingreso preferente para los cinco dias, zona cercana al escenario y pulsera luminosa.</p>
+            <button class="btn btn-glow select-ticket" type="button">Seleccionar</button>
+          </article>
+          <article class="ticket-card" data-price="1200" data-ticket="VIP Sunset 5 dias">
+            <span>VIP Sunset</span>
+            <h2>Bs 1200</h2>
+            <p>Pase completo con lounge elevado, barra exclusiva, merch oficial y acceso rapido.</p>
+            <button class="btn btn-glow select-ticket" type="button">Seleccionar</button>
+          </article>
+        </div>
+
+        <div class="section-title ticket-subtitle">
+          <p class="eyebrow">Entradas por dia</p>
+          <h2>Compra solo la noche que quieres vivir</h2>
+        </div>
+        <div class="ticket-grid day-ticket-grid">
+          <article class="ticket-card day-ticket" data-price="110" data-ticket="Dia Pop - 18 sep">
+            <span>18 sep</span>
+            <h2>Dia Pop</h2>
+            <p>Justin Bieber, Marama y Piso 21.</p>
+            <strong>Bs 110</strong>
+            <button class="btn btn-glow select-ticket" type="button">Seleccionar</button>
+          </article>
+          <article class="ticket-card day-ticket" data-price="120" data-ticket="Dia Trap - 19 sep">
+            <span>19 sep</span>
+            <h2>Dia Trap</h2>
+            <p>Bad Bunny, Duki y Lit Killah.</p>
+            <strong>Bs 120</strong>
+            <button class="btn btn-glow select-ticket" type="button">Seleccionar</button>
+          </article>
+          <article class="ticket-card day-ticket" data-price="115" data-ticket="Noche Reggaeton Latino - 20 sep">
+            <span>20 sep</span>
+            <h2>Reggaeton Latino</h2>
+            <p>Maluma, J Balvin y Nicky Jam.</p>
+            <strong>Bs 115</strong>
+            <button class="btn btn-glow select-ticket" type="button">Seleccionar</button>
+          </article>
+          <article class="ticket-card day-ticket" data-price="105" data-ticket="Noche de Despecho - 21 sep">
+            <span>21 sep</span>
+            <h2>Despecho</h2>
+            <p>Feid, Marco Antonio Solis y Turromanticos.</p>
+            <strong>Bs 105</strong>
+            <button class="btn btn-glow select-ticket" type="button">Seleccionar</button>
+          </article>
+          <article class="ticket-card day-ticket" data-price="130" data-ticket="Noche Pop Global - 22 sep">
+            <span>22 sep</span>
+            <h2>Pop Global</h2>
+            <p>Rihanna, Dua Lipa y The Weeknd.</p>
+            <strong>Bs 130</strong>
+            <button class="btn btn-glow select-ticket" type="button">Seleccionar</button>
+          </article>
+        </div>
+
+        <form class="checkout-panel" id="checkoutForm">
+          <h2>Reserva rapida</h2>
+          <div class="row g-3">
+            <div class="col-md-5">
+              <label for="ticketType" class="form-label">Pase</label>
+              <select class="form-select" id="ticketType">
+                <optgroup label="Pases completos - 5 dias">
+                  <option value="350">General 5 dias</option>
+                  <option value="680">Fan Pass 5 dias</option>
+                  <option value="1200">VIP Sunset 5 dias</option>
+                </optgroup>
+                <optgroup label="Entradas por dia">
+                  <option value="110">Dia Pop - 18 sep</option>
+                  <option value="120">Dia Trap - 19 sep</option>
+                  <option value="115">Noche Reggaeton Latino - 20 sep</option>
+                  <option value="105">Noche de Despecho - 21 sep</option>
+                  <option value="130">Noche Pop Global - 22 sep</option>
+                </optgroup>
+              </select>
+            </div>
+            <div class="col-md-3">
+              <label for="ticketQty" class="form-label">Cantidad</label>
+              <input class="form-control" id="ticketQty" type="number" value="1" min="1" max="10">
+            </div>
+            <div class="col-md-4 total-box">
+              <span>Total</span>
+              <strong id="ticketTotal">Bs 350</strong>
+            </div>
+          </div>
+          <button class="btn btn-glow mt-4" type="submit">Reservar ahora</button>
+          <p class="confirmation" id="confirmation" aria-live="polite"></p>
+        </form>
+      </section>
+    </main>
+
+    <div class="modal fade" id="buyerModal" tabindex="-1" aria-hidden="true">
+      <div class="modal-dialog modal-dialog-centered">
+        <div class="modal-content preview-modal buyer-modal">
+          <div class="modal-header border-0">
+            <h2 class="modal-title fs-5">Datos para comprar</h2>
+            <button type="button" class="btn-close btn-close-white" data-bs-dismiss="modal" aria-label="Cerrar"></button>
+          </div>
+          <form class="modal-body" id="buyerForm">
+            <div class="purchase-summary">
+              <span>Entrada seleccionada</span>
+              <strong id="purchaseSummary">General 5 dias - Bs 350</strong>
+            </div>
+            <div class="row g-3">
+              <div class="col-md-6">
+                <label for="buyerName" class="form-label">Nombre completo</label>
+                <input class="form-control" id="buyerName" type="text" required>
+              </div>
+              <div class="col-md-6">
+                <label for="buyerCi" class="form-label">CI</label>
+                <input class="form-control" id="buyerCi" type="text" required>
+              </div>
+              <div class="col-md-6">
+                <label for="buyerEmail" class="form-label">Correo</label>
+                <input class="form-control" id="buyerEmail" type="email" required>
+              </div>
+              <div class="col-md-6">
+                <label for="buyerPhone" class="form-label">Telefono</label>
+                <input class="form-control" id="buyerPhone" type="tel" required>
+              </div>
+            </div>
+            <button class="btn btn-glow mt-4 w-100" type="submit">Confirmar compra</button>
+          </form>
+        </div>
+      </div>
+    </div>
+
+    <footer class="site-footer"><div class="container"><span>JeniFest 2026</span><span>Cochabamba, Bolivia</span></div></footer>
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
+    <script src="js/main.js"></script>
+  </body>
+</html>
